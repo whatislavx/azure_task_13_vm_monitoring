@@ -8,7 +8,7 @@ mkdir -p /app
 
 cd /tmp
 rm -rf azure_task_13_vm_monitoring
-git clone https://github.com/mate-academy/azure_task_13_vm_monitoring.git
+git clone https://github.com/whatislavx/azure_task_13_vm_monitoring.git
 
 find /tmp/azure_task_13_vm_monitoring/app -type f -exec sed -i 's/\r$//' {} +
 
